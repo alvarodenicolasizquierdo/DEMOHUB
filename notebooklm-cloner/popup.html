@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+  body{font:13px system-ui;width:340px;padding:12px;margin:0}
+  h1{font-size:15px;margin:0 0 8px} button{width:100%;margin:4px 0;padding:7px;cursor:pointer}
+  label{display:block;margin-top:8px} input{width:100%;box-sizing:border-box;padding:5px}
+  #status{margin-top:8px;color:#555;white-space:pre-wrap} small{color:#777}
+</style></head><body>
+  <h1>NotebookLM Cloner</h1>
+  <button id="one">1. Capture this notebook</button>
+  <button id="many">1b. Capture all notebooks on this page (collection)</button>
+  <small>Library: <b id="count">0</b> notebook(s) captured</small>
+  <label>Target account index (the <code>authuser=</code> number of alvarodenicolas@gmail.com)
+    <input id="target" type="number" min="0" value="0"></label>
+  <button id="replay">2. Create copies in target account</button>
+  <button id="export">Export library (JSON)</button>
+  <button id="clear">Clear library</button>
+  <button id="debug">Debug dump (selector tuning)</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body></html>

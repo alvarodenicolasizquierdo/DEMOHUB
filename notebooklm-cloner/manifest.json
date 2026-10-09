@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "NotebookLM Cloner",
+  "version": "0.1.0",
+  "description": "Copy public NotebookLM notebooks, or whole collections, from one Google account to another.",
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": ["https://notebook.google.com/*", "https://notebooklm.google.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_title": "NotebookLM Cloner" },
+  "content_scripts": [
+    {
+      "matches": ["https://notebook.google.com/*", "https://notebooklm.google.com/*"],
+      "js": ["selectors.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
